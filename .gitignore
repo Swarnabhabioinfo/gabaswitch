@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+results/cache/
+results/*.log
+.DS_Store
+
+# generated submission artifacts (regenerate with pandoc)
+*.docx
+*.pdf
+
+# generated presentation deck (rebuild: python presentation/build_committee_deck.py)
+*.pptx

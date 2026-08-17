@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gabaswitch"
+version = "0.1.0"
+description = "Developmental spiking-network model of the GABA excitatory->inhibitory switch and critical-period miswiring in autism."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Swarnabha Chowdhury" },
+    { name = "Dinesh Gupta", email = "dinesh@icgeb.res.in" },
+]
+keywords = [
+    "computational neuroscience", "autism", "critical period",
+    "GABA switch", "KCC2", "NKCC1", "excitation inhibition balance",
+    "spiking neural network", "developmental plasticity", "BrainSpan",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.6",
+    "pandas>=2.0",
+    "statsmodels>=0.14",
+]
+
+[project.urls]
+Homepage = "https://github.com/Swarnabhabioinfo/gabaswitch"
+Repository = "https://github.com/Swarnabhabioinfo/gabaswitch"
+
+[project.optional-dependencies]
+fast = ["numba>=0.57"]
+test = ["pytest>=7.0"]
+dev = ["pytest>=7.0", "numba>=0.57"]
+
+[tool.setuptools]
+packages = ["gabaswitch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: end-to-end developmental runs (still fast, a few seconds)"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::RuntimeWarning"]

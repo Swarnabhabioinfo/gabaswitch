@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
+# optional but strongly recommended for the JIT-compiled spiking core:
+numba>=0.57
+# optional, for running the test-suite:
+pytest>=7.0

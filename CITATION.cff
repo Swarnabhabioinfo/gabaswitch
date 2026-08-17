@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "gabaswitch: a developmental GABA-switch spiking-network model of E/I dysregulation and critical-period miswiring in autism"
+type: software
+version: 0.1.0
+license: MIT
+# --- AUTHORS: fill in the ORCID iDs (and confirm the affiliation) before release ---
+authors:
+  - family-names: Chowdhury
+    given-names: Swarnabha
+    affiliation: "Translational Bioinformatics Group, International Centre for Genetic Engineering and Biotechnology (ICGEB), New Delhi, India"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- FILL IN
+  - family-names: Gupta
+    given-names: Dinesh
+    email: dinesh@icgeb.res.in
+    affiliation: "Translational Bioinformatics Group, International Centre for Genetic Engineering and Biotechnology (ICGEB), New Delhi, India"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- FILL IN
+# --- confirm the repository name once you create the public code repo ---
+repository-code: "https://github.com/Swarnabhabioinfo/gabaswitch"
+abstract: >-
+  A conductance-based leaky-integrate-and-fire spiking-network model in which the
+  GABA_A reversal potential follows the exact human SLC12A5 (KCC2) / SLC12A2 (NKCC1)
+  BrainSpan developmental trajectories, so the excitatory-to-inhibitory GABA switch
+  becomes an explicit function of developmental time. A single delay of that switch
+  mistimes an inhibition-gated plasticity window against an age-locked structural
+  brake, producing an emergent, lifelong activity-structure dissociation (recovered
+  firing rate and E/I ratio atop a frozen sensory-map deficit), a closed-form
+  two-timescale reduction, and, scaled onto a real human connectome, distance-dependent
+  long-range hypoconnectivity. The package includes the spiking core, the whole-brain
+  Hopf bridge, the regional BrainSpan mapping, and all experiment and analysis scripts.
+keywords:
+  - computational neuroscience
+  - spiking neural network
+  - excitation-inhibition balance
+  - critical period
+  - GABA switch
+  - KCC2
+  - NKCC1
+  - autism spectrum disorder
+  - homeostatic plasticity
+  - whole-brain modelling
