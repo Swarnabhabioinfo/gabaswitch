@@ -9,7 +9,7 @@ authors:
   - family-names: Chowdhury
     given-names: Swarnabha
     affiliation: "Translational Bioinformatics Group, International Centre for Genetic Engineering and Biotechnology (ICGEB), New Delhi, India"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- FILL IN
+    orcid: "https://orcid.org/0009-0006-4132-1216"
   - family-names: Gupta
     given-names: Dinesh
     email: dinesh@icgeb.res.in
