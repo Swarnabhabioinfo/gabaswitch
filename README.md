@@ -1,5 +1,9 @@
 # gabaswitch — a developmental GABA-switch spiking model of E/I dysregulation in autism
 
+[![CI](https://github.com/Swarnabhabioinfo/gabaswitch/actions/workflows/ci.yml/badge.svg)](https://github.com/Swarnabhabioinfo/gabaswitch/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
 **In-silico modelling of dynamic excitatory/inhibitory (E/I) dysregulation and critical
 periods.** Most computational "autism models" treat E/I imbalance as a *static* knob —
 turn inhibition down, show hyperexcitability, call it a day. The biology is not static.
