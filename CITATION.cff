@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "gabaswitch: code for 'Critical-period closure rules and near-threshold immature GABA govern whether a delayed chloride switch degrades map refinement in a spiking cortical model'"
+authors:
+  - family-names: Chowdhury
+    given-names: Swarnabha
+    affiliation: "Translational Bioinformatics Group, International Centre for Genetic Engineering and Biotechnology, New Delhi, India"
+    orcid: "https://orcid.org/0009-0006-4132-1216"
+  - family-names: Gupta
+    given-names: Dinesh
+    affiliation: "Translational Bioinformatics Group, International Centre for Genetic Engineering and Biotechnology, New Delhi, India"
+version: 1.0.1
+doi: "10.5281/zenodo.XXXXXXX"
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/Swarnabhabioinfo/gabaswitch"
+keywords:
+  - computational neuroscience
+  - spiking network model
+  - critical period
+  - GABA polarity switch
+  - KCC2
+  - NKCC1
+  - map refinement

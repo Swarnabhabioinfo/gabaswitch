@@ -1,0 +1,12 @@
+# Caches that Python and Numba write when the code runs
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+update_2026-12-02/runs/numba_cache/
+
+# Inputs copied from the Zenodo deposit, and outputs of the scripts.
+# This repository holds no data, results or figures.
+/data/
+/results/
+/figures/
